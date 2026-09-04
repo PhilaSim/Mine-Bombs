@@ -1,44 +1,45 @@
 # Mine-Bombs
 
-A fast-paced puzzle-action game where players navigate danger, make strategic decisions, and avoid hidden mines while searching for opportunities to progress.
+> A fast-paced puzzle-action game built around exploration, risk, and strategic decision-making.
 
 ## Overview
 
-**Mine-Bombs** combines exploration, risk, and quick decision-making into a compact game experience. Every move matters, making the project a fun way to experiment with game mechanics and interactive web development.
+**Mine-Bombs** is a compact interactive game project where players navigate danger while making decisions around hidden hazards and progression. The project explores browser-based gameplay, game-state logic, and engaging user interaction.
 
-## Highlights
+## Features
 
-- 💣 Mine-based hazards
-- 🧩 Puzzle and strategy elements
-- 🎮 Interactive gameplay
-- ⚡ Fast-paced experience
-- 🏆 Designed around risk and reward
+- Mine-based hazards
+- Puzzle and strategy elements
+- Interactive gameplay
+- Risk-and-reward mechanics
+- Fast-paced game loop
 
 ## Getting Started
 
-Clone the repository and follow the project's existing setup instructions.
+Clone the repository:
 
 ```bash
 git clone https://github.com/PhilaSim/Mine-Bombs.git
 cd Mine-Bombs
 ```
 
-If the project includes package dependencies, install them using the configured package manager before starting the application.
+Follow the project's existing entry point and configuration to launch the game locally. If dependencies are defined, install them using the project's configured package manager.
 
-## Project Goals
+## Project Objectives
 
 - Experiment with browser-based game mechanics
-- Build engaging interactive experiences
-- Explore collision, movement, scoring, and game-state logic
+- Develop engaging interactive experiences
+- Explore movement, scoring, collision, and game-state logic
+- Practice designing clear gameplay loops
 
 ## Contributing
 
-Found a bug or have an idea? Open an issue or submit a pull request with a clear description of your changes.
+Found a bug or have an idea? Open an issue or submit a pull request with a clear explanation of the proposed change.
 
 ## License
 
-No license has been specified for this repository yet.
+No license has been specified for this repository.
 
----
+## Author
 
-Built by **PhilaSim**.
+**PhilaSim**
